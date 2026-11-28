@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""產生 docs/ 靜態網站：藍星十帖・Cy可樂老師傳（GitHub Pages 用）"""
+"""產生 docs/ 靜態網站：藍星十帖・Cy可樂老師傳（GitHub Pages 用）
+
+注意：此腳本保留 v20261018.1 初期建站流程，僅涵蓋外傳 01–20；
+現行 docs/ 已含後續頁面與版本修訂，重跑前請先同步腳本內容。
+"""
 import html, os, re, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))

@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""為既有 docs/ 頁面加上「3D 世界」入口，並更新版號。可重複執行（幂等）。"""
+"""為既有 docs/ 頁面加上「3D 世界」入口，並更新版號。可重複執行（冪等）。
+
+注意：此腳本是 v20261019.2 的歷史遷移補丁；OLD_VER／NEW_VER 反映當時版本。
+"""
 import os, re, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))

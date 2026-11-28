@@ -21,7 +21,7 @@
 | # | 驗收項目（依據宣稱） | 結果 | 證據 |
 |---|---|---|---|
 | 1 | 主線十帖 s01–s10、外傳二十一帖 o01–o21（共 31 篇全文） | ✅ PASS | `docs/s*.html` 10 個 + `docs/o*.html` 21 個，+`index.html` 共 32 頁；原始檔 `藍星十帖/stories/`、`stories-o/` 各 10/21 篇 |
-| 2 | 封面水彩 31 張＋banner（READMEm）；REPORT 稱「32 張（含 banner）」 | ✅ PASS | `docs/images/cover-01..10.png`＋`cover-o01..o21.png`（31）+`banner.png`，32 檔案全數存在；每篇詳情頁皆引用自己的封面 |
+| 2 | 封面水彩 31 張＋banner（README）；REPORT 稱「32 張（含 banner）」 | ✅ PASS | `docs/images/cover-01..10.png`＋`cover-o01..o21.png`（31）+`banner.png`，32 檔案全數存在；每篇詳情頁皆引用自己的封面 |
 | 3 | ←/→ 方向鍵循環翻頁（s01→s10→o01→o21→s01） | ✅ PASS | 31 篇詳情頁均有 `keydown`＋`nav-prev/nav-next`；實抽驗證循環順序正確（s01↔o21、s10↔o01…），IIFE 已調用 |
 | 4 | 全站頁尾版本號（vYYYYMMDD.N 制度） | ⚠️ 部分 | 32 頁 docs 全為 `v20261019.3` ✅；但 **`docs/worlds/index.html` 完全沒有版本頁尾**，與 WORKLOG 11:15「32 頁頁尾升至 .3（含 3D 世界頁）」宣稱不符（見問題 A） |
 | 5 | 3D 世界：十帖各一世界、每帖 4 記憶節點＝40 段 | ✅ PASS | `worlds.js` 10 個場景（s01–s10）、每場景 4 個記憶節點（4×10＝40）；`title:` 共 50（10 場景標題＋40 節點）；SEALS 帖語 10 句 |
@@ -47,7 +47,7 @@
 - 判定：若驗收標準是「僅移除舊平台名」→ 通過；若標準是「公開故事不點名任何真實供應商」→ **不通過**。原話「不點名供應商」採廣義，故列為不通過，需決策：統一改中性說法（改中性說法，例：開源自助部署／開源管理台），或經使用者書面確認保留這兩個作為敘事對照名。
 
 ### 問題 C（衛生・中）— `.omc/` 營運狀態被提交進公開 repo
-- 目前公開 repo 提交���含 41 個 `.omc/` 檔案（sessions、session-end-jobs/runs、project-memory、agent-replay 等），且**未列入 .gitignore**。
+- 目前公開 repo 提交內含 41 個 `.omc/` 檔案（sessions、session-end-jobs/runs、project-memory、agent-replay 等），且**未列入 .gitignore**。
 - 工作樹另新增 `.omc/`、`docs/.omc/`、`藍星十帖/stories-o/.omc/`、`藍星十帖/.omc/` 大量未追蹤狀態檔，下次 `git add -A` 會被整批帶入。
 - 風險：營運/對話狀態（agent-replay、session JSON）可能夾帶私有資訊；每次 push 都額外churn 這些檔案。
 - 建議：`echo '.omc/' >> .gitignore` 並 `git rm -r --cached .omc`（歷史殘留可保留或另清）。
