@@ -17,6 +17,16 @@
 - 小說總覽：https://tboydar.github.io/cycola-novel/
 - 3D 世界：https://tboydar.github.io/cycola-novel/worlds/
 
+## 讀完主線，可把這幾帖放在一起
+
+| 想追的線索 | 對讀篇目 | 重讀時留意 |
+| --- | --- | --- |
+| 凌晨三點十四分 | [三點十四分的貓](藍星十帖/stories-o/02.md) → [三點十四分的籠位](藍星十帖/stories-o/11.md) | 同一個時刻，一次從小魚的陽台讀起，一次從雨夜的診所讀起。誰在等消息？誰要趕在天亮前做決定？ |
+| 一件事怎麼天天做到 | [梅雨、蟲與 Cron](藍星十帖/stories/04.md) → [我的 cron 跑在人的手上](藍星十帖/stories-o/19.md) | 第一篇跟著老師看機器，第二篇換藍鵝自己說話。換了敘述者，誰在照顧誰？ |
+| 留在手上的技術 | [一爆](藍星十帖/stories-o/20.md) → [雲端遷爐](藍星十帖/stories-o/21.md) | 先看烘焙機和藍鵝並排的場景，再看教學站要搬家的那封信。「爐」在兩篇裡各指什麼？ |
+
+讀書會可以從[小魚的陽台](https://github.com/tboydar/cycola-novel/blob/44e01e0e2b257d0f7c12a1c957b017d0879d7252/%E8%97%8D%E6%98%9F%E5%8D%81%E5%B8%96/stories-o/02.md)開始，每人各找一個聲音和一件物品，看看換了視角之後，自己最先注意到的細節是否也跟著改變。
+
 ## 本地預覽
 
 本專案輸出為純靜態網站；閱讀不需要帳號或 API key。本地預覽只需要 Python 3 內建的 `http.server`，不需安裝 npm 或 pip 套件。因 3D 世界使用 JavaScript modules，建議透過本地 HTTP 伺服器開啟，不要直接用 `file://` 開啟 HTML。
