@@ -22,13 +22,13 @@
 本專案輸出為純靜態網站；閱讀不需要帳號或 API key。本地預覽只需要 Python 3 內建的 `http.server`，不需安裝 npm 或 pip 套件。因 3D 世界使用 JavaScript modules，建議透過本地 HTTP 伺服器開啟，不要直接用 `file://` 開啟 HTML。
 
 ```bash
-python3 -m http.server 8000 --directory docs
+python3 -m http.server --bind 127.0.0.1 8000 --directory docs
 ```
 
 然後開啟：
 
-- 小說總覽：`http://localhost:8000/`
-- 3D 世界：`http://localhost:8000/worlds/`
+- 小說總覽：`http://127.0.0.1:8000/`
+- 3D 世界：`http://127.0.0.1:8000/worlds/`
 
 ## 專案結構
 
